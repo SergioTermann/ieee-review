@@ -1,0 +1,4 @@
+interface:
+  display_name: "IEEE Transactions 审稿"
+  short_description: "自动查找当前项目的 LaTeX 论文，提供 IEEE 审稿意见与逐条回复指导"
+  default_prompt: "请使用 $ieee-review 自动查找并读取当前项目的 tex 主稿、章节及相关材料，按固定五部分模板完成审稿，给出具体修改建议和逐条回复指导。"
